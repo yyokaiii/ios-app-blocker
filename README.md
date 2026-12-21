@@ -19,6 +19,8 @@ This app does **not** send any of your information to me or anybody else. To put
 
 ## Planned Features
 - Multi-Account support.
+- Timer support
+- Hide Reels in DMs
 
 ## Currently supported apps
 - Instagram
